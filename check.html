@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <style>
+    footer {
+    background-color: #333;
+    color: #E0E0E0;
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 10vw;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 10px;
+}
+
+.footer-section h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #4A9D92; /* Matches your theme */
+}
+
+.footer-section p,
+.footer-section a {
+    font-size: 16px;
+    color: #E0E0E0;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #4A9D92;
+}
+
+/* Quick Links */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 5px 0;
+}
+
+.footer-section ul li a {
+    color: #E0E0E0;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    color: #4A9D92;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
+  </style>
+
+</body>
+</html>
